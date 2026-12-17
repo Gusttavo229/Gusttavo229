@@ -1,7 +1,8 @@
 ﻿# Olá! Eu sou o Luis Gustavo 🤓
 
-[![LINKEDIN](https://shields.io)](SEU_LINK_DO_LINKEDIN_AQUI)
-[![INSTAGRAM](https://shields.io)](SEU_LINK_DO_INSTAGRAM_AQUI)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![GitHub](https://shields.io)](https://github.com/Gusttavo229)
+
 
 
 # 📊 Apresentação Profissional: Luís Gustavo de Sousa Lucas
