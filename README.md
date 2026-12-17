@@ -1,7 +1,9 @@
 ﻿# Olá! Eu sou o Luis Gustavo 🤓
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![GitHub](https://shields.io)](https://github.com/Gusttavo229)
+[![Assinatura Luis Gustavo](assinatura.png)](https://linkedin.com)
+
+[![Assinatura Luis Gustavo](assinatura.png)](https://github.com)
+
 
 
 
